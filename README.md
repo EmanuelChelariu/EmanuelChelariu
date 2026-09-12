@@ -1,11 +1,10 @@
 # Ciao, sono Emanuel 👋 / Hi, I'm Emanuel
 
-**On/Web** — full-stack developer & consulente digitale · Roma, IT
+**Emanuel Chelariu** — full-stack developer · Roma, IT
 Costruisco applicazioni web, app mobile e gestionali su misura.
-_Full-stack developer & digital consultant. I build web apps, mobile apps and custom
-management systems._
+_Full-stack developer. I build web apps, mobile apps and custom management systems._
 
-🌐 [on-website.net](https://www.on-website.net) · 💼 Aperto a progetti e collaborazioni / open to work
+💼 Aperto a progetti e collaborazioni / open to work
 
 ### 🛠️ Stack
 
@@ -29,8 +28,13 @@ management systems._
 
 ### 📌 In evidenza / Featured
 
-- **[on-website](https://github.com/EmanuelChelariu/on-website)** — il sito On/Web:
-  Astro + Tailwind, statico, multilingua. Live su [on-website.net](https://www.on-website.net).
+- **[OpenMontage](https://github.com/EmanuelChelariu/OpenMontage)** — sistema open-source di
+  produzione video agentica: 12 pipeline, 100+ tool, 700+ file di skill e conoscenza di produzione.
+  _Open-source agentic video production system._ → [openmontage.video](https://www.openmontage.video/)
+- **[.github](https://github.com/EmanuelChelariu/.github)** — workflow GitHub Actions riusabili,
+  SHA-pinned, pnpm. _Shared reusable CI workflows._
+- **[renovate-config](https://github.com/EmanuelChelariu/renovate-config)** — preset Renovate condiviso:
+  `config:best-practices`, automerge patch/minor, action SHA-pinned.
 
 > ℹ️ La maggior parte del mio lavoro vive in repository private (progetti per clienti).
 > _Most of my work lives in private client repositories._
