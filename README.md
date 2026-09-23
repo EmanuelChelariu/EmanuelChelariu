@@ -6,6 +6,10 @@ _Full-stack developer. I build web apps, mobile apps and custom management syste
 
 💼 Aperto a progetti e collaborazioni / open to work
 
+🌐 [emanuelchelariu.com](https://emanuelchelariu.com) ·
+✉️ [info@emanuelchelariu.com](mailto:info@emanuelchelariu.com) ·
+💼 [LinkedIn](https://www.linkedin.com/in/emanuelchelariu)
+
 ### 🛠️ Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
