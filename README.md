@@ -1,10 +1,10 @@
 # Ciao, sono Emanuel 👋 / Hi, I'm Emanuel
 
-**Emanuel Chelariu** — full-stack developer · Roma, IT
-Costruisco applicazioni web, app mobile e gestionali su misura.
-_Full-stack developer. I build web apps, mobile apps and custom management systems._
+**Emanuel Chelariu** — full-stack developer · React Native & Next.js · Roma, IT
+Costruisco app mobile, applicazioni web e gestionali su misura, dal modello dati al deploy.
+_Full-stack developer. I build mobile apps, web apps and custom management systems, from data model to deployment._
 
-💼 Aperto a progetti e collaborazioni / open to work
+💼 Aperto a nuove opportunità da remoto / open to remote roles
 
 🌐 [emanuelchelariu.com](https://emanuelchelariu.com) ·
 ✉️ [info@emanuelchelariu.com](mailto:info@emanuelchelariu.com) ·
@@ -13,32 +13,40 @@ _Full-stack developer. I build web apps, mobile apps and custom management syste
 ### 🛠️ Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000?logo=expo&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000?logo=next.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=white)
 
 ### 💡 Cosa faccio / What I do
 
-- 🌍 App web multilingua (IT/RO/EN) — Next.js · Astro
-- 📱 App mobile — React Native/Expo · Flutter
-- 🧾 Gestionali & dashboard su misura per aziende / Custom management systems & dashboards
-- ⚡ PWA, performance (Lighthouse 95+), accessibilità
+- 📱 App mobile React Native/Expo: offline-first, notifiche push, integrazione con backend REST
+  _Mobile apps: offline-first, push notifications, REST backend integration_
+- 🧾 Gestionali web su misura — Next.js · PostgreSQL · Prisma
+  _Custom web management systems_
+- 🌍 App multilingua (IT/RO/EN) e PWA installabili
+  _Multilingual apps and installable PWAs_
 
-### 📌 In evidenza / Featured
+### 📌 Progetti / Projects
 
-- **[OpenMontage](https://github.com/EmanuelChelariu/OpenMontage)** — sistema open-source di
-  produzione video agentica: 12 pipeline, 100+ tool, 700+ file di skill e conoscenza di produzione.
-  _Open-source agentic video production system._ → [openmontage.video](https://www.openmontage.video/)
+- **CantiereApp** — app Android/iOS per cantieri, offline-first, con un backend REST separato
+  (token con rinnovo automatico, errori tipizzati). _In produzione / in production._
+- **ERP & gestionale presenze** — Next.js · PostgreSQL, ruoli e permessi su 6 livelli,
+  costi/ricavi per cantiere. _In produzione / in production._
+- **Cricco** — SaaS multi-tenant per officine: monorepo Next.js + Expo, isolamento dati con
+  Row Level Security. _In sviluppo / in development._
+- **Gestionale per atelier di moda** — magazzino colore × taglia, costo medio ponderato,
+  login OTP. _In produzione / in production._
+
+> ℹ️ Questi progetti vivono in repository private (clienti e prodotti propri).
+> _These projects live in private repositories (clients and own products)._
+
+### 🔧 Open source
+
 - **[.github](https://github.com/EmanuelChelariu/.github)** — workflow GitHub Actions riusabili,
   SHA-pinned, pnpm. _Shared reusable CI workflows._
 - **[renovate-config](https://github.com/EmanuelChelariu/renovate-config)** — preset Renovate condiviso:
   `config:best-practices`, automerge patch/minor, action SHA-pinned.
-
-> ℹ️ La maggior parte del mio lavoro vive in repository private (progetti per clienti).
-> _Most of my work lives in private client repositories._
