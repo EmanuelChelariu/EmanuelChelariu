@@ -5,6 +5,7 @@ TypeScript · React Native / Expo · Next.js · PostgreSQL / Prisma
 
 | Project | What it is | Status |
 |---|---|---|
+| **BisericiHub** | Church management platform: member registry, treasury with fiscal receipts, calendar. Next.js web portal + Expo mobile app, built in a two-person team | In production |
 | **CantiereApp** | Offline-first Android/iOS app for construction sites, with a separate REST backend | In production |
 | **ERP & attendance** | Next.js + PostgreSQL, six-level roles and permissions, cost and revenue per site | In production |
 | **Atelier management** | Stock by colour × size, weighted average cost, OTP login | In production |
